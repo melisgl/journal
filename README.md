@@ -1802,7 +1802,7 @@ there is nowhere to return values from replay-triggered functions.
     Like [`DEFINE-INVOKED`][3153], but with [`FLET`][091c] instead of [`DEFUN`][f472]. The event
     name and the function are associated in the dynamic extent of `BODY`.
     [`WITH-JOURNALING`][6131] does not change the bindings. The example in
-    `DEFINE-INVOKED` can be rewritten as:
+    `DEFINE-INVOKED` can be rewritten as
 
     ```
     (let ((state nil))
@@ -3206,7 +3206,7 @@ journals. Here, we go into the details.
 - \[function\] **SYNC-JOURNAL** *\&OPTIONAL (JOURNAL (RECORD-JOURNAL))*
 
     Durably persist changes made to `JOURNAL` if [`JOURNAL-SYNC`][0752] is `T`.
-    The changes that are persisted are 
+    The changes that are persisted are
 
     - [`WRITE-EVENT`][01fd]s and [`JOURNAL-STATE`][03de] changes made in an enclosing
       [`WITH-JOURNALING`][6131]; and

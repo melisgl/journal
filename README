@@ -1458,7 +1458,7 @@ there is nowhere to return values from replay-triggered functions.
     Like DEFINE-INVOKED, but with FLET instead of DEFUN. The event
     name and the function are associated in the dynamic extent of BODY.
     WITH-JOURNALING does not change the bindings. The example in
-    DEFINE-INVOKED can be rewritten as:
+    DEFINE-INVOKED can be rewritten as
 
         (let ((state nil))
           (flet-invoked ((foo (x) ("foo")
@@ -2680,7 +2680,7 @@ journals. Here, we go into the details.
 - [function] SYNC-JOURNAL &OPTIONAL (JOURNAL (RECORD-JOURNAL))
 
     Durably persist changes made to JOURNAL if JOURNAL-SYNC is T.
-    The changes that are persisted are 
+    The changes that are persisted are
 
     - WRITE-EVENTs and JOURNAL-STATE changes made in an enclosing
       WITH-JOURNALING; and

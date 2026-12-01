@@ -3157,7 +3157,7 @@
   """Like DEFINE-INVOKED, but with FLET instead of DEFUN. The event
   name and the function are associated in the dynamic extent of BODY.
   WITH-JOURNALING does not change the bindings. The example in
-  DEFINE-INVOKED can be rewritten as:
+  DEFINE-INVOKED can be rewritten as
 
   ```
   (let ((state nil))
